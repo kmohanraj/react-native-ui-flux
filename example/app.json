@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "React Native UI Flux",
+    "slug": "react-native-ui-flux-example",
+    "version": "0.1.0",
+    "android": { "package": "com.lintworks.uiexample" },
+    "ios": { "bundleIdentifier": "com.lintworks.uiexample" }
+  }
+}

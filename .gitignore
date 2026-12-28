@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.expo/
+.env*
+*.tgz
+coverage/
+*.log
+*.tsbuildinfo
+example/android/
+example/ios/
+
+artifacts/
